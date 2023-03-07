@@ -2,6 +2,7 @@
 
 ## Web Server: 
 swooki@ cd /Users/swooki/Desktop/web/prayer
+
 swooki$ python3 -m http.server
 
 ## Mongo Database
@@ -16,5 +17,12 @@ brew services stop mongodb-community@6.0
 
 
 
+To run MongoDB (i.e. the mongod process) manually as a background process, run:
+
+For macOS running Intel processors:
+
+----
+
+----
 mongod --config /usr/local/etc/mongod.conf --fork
 
