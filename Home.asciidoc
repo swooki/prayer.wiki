@@ -22,4 +22,5 @@ For macOS running Intel processors:
 ----
 mongod --config /usr/local/etc/mongod.conf --fork
 ----
-
+To stop a mongod running as a background process, connect to the mongod using 
+mongosh, and issue the shutdown command as needed.
